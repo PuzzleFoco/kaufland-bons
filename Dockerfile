@@ -24,7 +24,7 @@ RUN playwright install --with-deps chromium
 
 # Upstream client, pinned. It declares python>=3.15; the code only needs PEP 758
 # (3.14), so the constraint is relaxed for this image.
-ARG KAUFLAND_REF=66e39463a4c7bf0d0adc1d2b4474548fbd6f7461
+ARG KAUFLAND_REF=e0a8cddbe57a13e4583998ef81774be23797247e
 RUN git clone --quiet https://github.com/BlackDark/kaufland-api /opt/kaufland-src \
  && cd /opt/kaufland-src \
  && git checkout --quiet "${KAUFLAND_REF}" \
